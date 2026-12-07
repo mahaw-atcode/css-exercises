@@ -1,1 +1,10 @@
 /* Add CSS Styling */
+.avatar.proportioned{
+    width: 300px;
+    /* height: auto;-----> no need height will adjust it self by default*/
+}
+.avatar.distorted
+{
+    height: 400px;
+    width: 200px;
+}

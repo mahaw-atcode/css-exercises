@@ -1,1 +1,36 @@
 /* Add CSS Styling */
+/* .container .text{
+    background-color: yellow;
+    color: red;
+    font-size: 20;
+    text-align:center;
+
+} */
+
+
+ /* this works too */
+ div .text{
+    background-color: yellow;
+    color: red;
+    font-size: 20;
+    text-align:center;
+
+ }
+
+ /*
+ other opitons the could be used 
+   div p   
+   .container p 
+
+
+
+
+
+
+
+
+
+
+
+
+
